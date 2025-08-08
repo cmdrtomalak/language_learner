@@ -1,0 +1,4831 @@
+[
+  {
+    "id": 1,
+    "cantonese": "你好",
+    "jyutping": "nei5 hou2",
+    "english": "Hello",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": 2,
+    "cantonese": "早晨",
+    "jyutping": "zou2 san4",
+    "english": "Good morning",
+    "tags": [
+      "greeting",
+      "daily"
+    ]
+  },
+  {
+    "id": 3,
+    "cantonese": "午安",
+    "jyutping": "ng5 on1",
+    "english": "Good afternoon",
+    "tags": [
+      "greeting",
+      "daily"
+    ]
+  },
+  {
+    "id": 4,
+    "cantonese": "晚安",
+    "jyutping": "maan5 on1",
+    "english": "Good night",
+    "tags": [
+      "greeting",
+      "daily"
+    ]
+  },
+  {
+    "id": 5,
+    "cantonese": "再見",
+    "jyutping": "zoi3 gin3",
+    "english": "Goodbye",
+    "tags": [
+      "greeting"
+    ]
+  },
+  {
+    "id": 6,
+    "cantonese": "多謝",
+    "english": "Thank you (for a gift)",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "do1 ze6"
+  },
+  {
+    "id": 7,
+    "cantonese": "唔該",
+    "english": "Thank you (for a service)",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "m4 goi1"
+  },
+  {
+    "id": 8,
+    "cantonese": "唔使客氣",
+    "english": "You’re welcome",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "m4 sai2 haak3 hei3"
+  },
+  {
+    "id": 9,
+    "cantonese": "對唔住",
+    "english": "Sorry",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "deoi3 m4 zyu6"
+  },
+  {
+    "id": 10,
+    "cantonese": "唔緊要",
+    "english": "No problem / It’s okay",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "m4 gan2 jiu3"
+  },
+  {
+    "id": 11,
+    "cantonese": "請問",
+    "jyutping": "cing2 man6",
+    "english": "Excuse me (to ask a question)",
+    "tags": [
+      "polite",
+      "question"
+    ]
+  },
+  {
+    "id": 12,
+    "cantonese": "麻煩你",
+    "jyutping": "maa4 faan4 nei5",
+    "english": "Please / Could you help",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": 13,
+    "cantonese": "唔該借過",
+    "jyutping": "m4 goi1 ze3 gwo3",
+    "english": "Excuse me (passing through)",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": 14,
+    "cantonese": "恭喜晒",
+    "jyutping": "gung1 hei2 saai3",
+    "english": "Congratulations",
+    "tags": [
+      "greeting",
+      "smalltalk"
+    ]
+  },
+  {
+    "id": 15,
+    "cantonese": "生日快樂",
+    "jyutping": "saang1 jat6 faai3 lok6",
+    "english": "Happy Birthday",
+    "tags": [
+      "greeting",
+      "smalltalk"
+    ]
+  },
+  {
+    "id": 16,
+    "cantonese": "新年快樂",
+    "english": "Happy New Year",
+    "tags": [
+      "greeting",
+      "smalltalk"
+    ],
+    "jyutping": "san1 nin4 faai3 lok6"
+  },
+  {
+    "id": 17,
+    "cantonese": "身體健康",
+    "english": "Wish you good health",
+    "tags": [
+      "smalltalk",
+      "polite"
+    ],
+    "jyutping": "san1 tai2 gin6 hong1"
+  },
+  {
+    "id": 18,
+    "cantonese": "好耐冇見",
+    "english": "Long time no see",
+    "tags": [
+      "smalltalk",
+      "greeting"
+    ],
+    "jyutping": "hou2 noi6 mou5 gin3"
+  },
+  {
+    "id": 19,
+    "cantonese": "最近點呀？",
+    "english": "How have you been lately?",
+    "tags": [
+      "smalltalk",
+      "question"
+    ],
+    "jyutping": "zeoi6 gan6 dim2 aa3"
+  },
+  {
+    "id": 20,
+    "cantonese": "我好好，多謝",
+    "english": "I’m good, thanks",
+    "tags": [
+      "smalltalk"
+    ],
+    "jyutping": "ngo5 hou2 hou2, do1 ze6"
+  },
+  {
+    "id": 21,
+    "cantonese": "你叫咩名？",
+    "english": "What’s your name?",
+    "tags": [
+      "smalltalk",
+      "question"
+    ],
+    "jyutping": "nei5 giu3 me1 meng2"
+  },
+  {
+    "id": 22,
+    "cantonese": "我叫（名字）",
+    "english": "My name is (name)",
+    "tags": [
+      "smalltalk"
+    ],
+    "jyutping": "ngo5 giu3 (meng2 zi6)"
+  },
+  {
+    "id": 23,
+    "cantonese": "你幾多歲？",
+    "english": "How old are you?",
+    "tags": [
+      "smalltalk",
+      "question"
+    ],
+    "jyutping": "nei5 gei2 do1 seoi3"
+  },
+  {
+    "id": 24,
+    "cantonese": "我嚟自（地方）",
+    "english": "I’m from (place)",
+    "tags": [
+      "smalltalk"
+    ],
+    "jyutping": "ngo5 lei4 zi6 (dei6 fong1)"
+  },
+  {
+    "id": 25,
+    "cantonese": "好開心識到你",
+    "english": "Nice to meet you",
+    "tags": [
+      "smalltalk",
+      "polite"
+    ],
+    "jyutping": "hou2 hoi1 sam1 sik1 dou3 nei5"
+  },
+  {
+    "id": 26,
+    "cantonese": "你識講廣東話嗎？",
+    "english": "Do you speak Cantonese?",
+    "tags": [
+      "question",
+      "smalltalk"
+    ],
+    "jyutping": "nei5 sik1 gong2 gwong2 dung1 waa6 maa3"
+  },
+  {
+    "id": 27,
+    "cantonese": "我識講少少廣東話",
+    "english": "I speak a little Cantonese",
+    "tags": [
+      "smalltalk"
+    ],
+    "jyutping": "ngo5 sik1 gong2 siu2 siu2 gwong2 dung1 waa6"
+  },
+  {
+    "id": 28,
+    "cantonese": "我唔識講廣東話",
+    "english": "I don’t speak Cantonese",
+    "tags": [
+      "smalltalk"
+    ],
+    "jyutping": "ngo5 m4 sik1 gong2 gwong2 dung1 waa6"
+  },
+  {
+    "id": 29,
+    "cantonese": "你可以講慢啲嗎？",
+    "english": "Can you speak more slowly?",
+    "tags": [
+      "polite",
+      "question"
+    ],
+    "jyutping": "nei5 ho2 ji5 gong2 maan6 di1 maa3"
+  },
+  {
+    "id": 30,
+    "cantonese": "你可以再講一次嗎？",
+    "english": "Can you say it again?",
+    "tags": [
+      "polite",
+      "question"
+    ],
+    "jyutping": "nei5 ho2 ji5 zoi3 gong2 jat1 ci3 maa3"
+  },
+  {
+    "id": 31,
+    "cantonese": "我聽唔明",
+    "english": "I don’t understand (by hearing)",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 teng1 m4 ming4"
+  },
+  {
+    "id": 32,
+    "cantonese": "我睇唔明",
+    "english": "I don’t understand (by reading)",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 tai2 m4 ming4"
+  },
+  {
+    "id": 33,
+    "cantonese": "明唔明白？",
+    "english": "Do you understand?",
+    "tags": [
+      "question"
+    ],
+    "jyutping": "ming4 m4 ming4 baak6"
+  },
+  {
+    "id": 34,
+    "cantonese": "明白，多謝",
+    "english": "I understand, thanks",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ming4 baak6, do1 ze6"
+  },
+  {
+    "id": 35,
+    "cantonese": "係",
+    "jyutping": "hai6",
+    "english": "Yes",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": 36,
+    "cantonese": "唔係",
+    "jyutping": "m4 hai6",
+    "english": "No",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": 37,
+    "cantonese": "可能",
+    "jyutping": "ho2 nang4",
+    "english": "Maybe / Possibly",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": 38,
+    "cantonese": "梗係啦",
+    "english": "Of course",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "gang2 hai6 laa1"
+  },
+  {
+    "id": 39,
+    "cantonese": "唔好意思",
+    "english": "Excuse me / Sorry to bother",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "m4 hou2 ji3 si1"
+  },
+  {
+    "id": 40,
+    "cantonese": "唔該等一等",
+    "english": "Please wait a moment",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "m4 goi1 dang2 jat1 dang2"
+  },
+  {
+    "id": 41,
+    "cantonese": "而家幾點？",
+    "english": "What time is it now?",
+    "tags": [
+      "time",
+      "question"
+    ],
+    "jyutping": "ji4 gaa1 gei2 dim2"
+  },
+  {
+    "id": 42,
+    "cantonese": "而家（幾點）",
+    "english": "It’s (time) now",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "ji4 gaa1 (gei2 dim2)"
+  },
+  {
+    "id": 43,
+    "cantonese": "今日",
+    "english": "Today",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "gam1 jat6"
+  },
+  {
+    "id": 44,
+    "cantonese": "琴日",
+    "english": "Yesterday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "kam4 jat6"
+  },
+  {
+    "id": 45,
+    "cantonese": "聽日",
+    "english": "Tomorrow",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "ting1 jat6"
+  },
+  {
+    "id": 46,
+    "cantonese": "而家",
+    "english": "Now",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "ji4 gaa1"
+  },
+  {
+    "id": 47,
+    "cantonese": "一陣",
+    "english": "Later / In a while",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "jat1 zan6"
+  },
+  {
+    "id": 48,
+    "cantonese": "朝早",
+    "english": "Morning",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "ziu1 zou2"
+  },
+  {
+    "id": 49,
+    "cantonese": "下晝",
+    "english": "Afternoon",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "haa6 zau3"
+  },
+  {
+    "id": 50,
+    "cantonese": "夜晚",
+    "english": "Night / Evening",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "je6 maan5"
+  },
+  {
+    "id": 51,
+    "cantonese": "星期一",
+    "english": "Monday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "sing1 kei4 jat1"
+  },
+  {
+    "id": 52,
+    "cantonese": "星期二",
+    "english": "Tuesday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "sing1 kei4 ji6"
+  },
+  {
+    "id": 53,
+    "cantonese": "星期三",
+    "english": "Wednesday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "sing1 kei4 saam1"
+  },
+  {
+    "id": 54,
+    "cantonese": "星期四",
+    "english": "Thursday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "sing1 kei4 sei3"
+  },
+  {
+    "id": 55,
+    "cantonese": "星期五",
+    "english": "Friday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "sing1 kei4 ng5"
+  },
+  {
+    "id": 56,
+    "cantonese": "星期六",
+    "english": "Saturday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "sing1 kei4 luk6"
+  },
+  {
+    "id": 57,
+    "cantonese": "星期日",
+    "english": "Sunday",
+    "tags": [
+      "time"
+    ],
+    "jyutping": "sing1 kei4 jat6"
+  },
+  {
+    "id": 58,
+    "cantonese": "幾多點開始？",
+    "english": "What time does it start?",
+    "tags": [
+      "time",
+      "question"
+    ],
+    "jyutping": "gei2 do1 dim2 hoi1 ci2"
+  },
+  {
+    "id": 59,
+    "cantonese": "幾點收工？",
+    "english": "What time do you finish work?",
+    "tags": [
+      "time",
+      "work",
+      "question"
+    ],
+    "jyutping": "gei2 dim2 sau1 gung1"
+  },
+  {
+    "id": 60,
+    "cantonese": "準時",
+    "english": "On time",
+    "tags": [
+      "time",
+      "work"
+    ],
+    "jyutping": "zeon2 si4"
+  },
+  {
+    "id": 61,
+    "cantonese": "肚餓未？",
+    "english": "Are you hungry?",
+    "tags": [
+      "food",
+      "question"
+    ],
+    "jyutping": "tou5 ngo6 mei6"
+  },
+  {
+    "id": 62,
+    "cantonese": "我好肚餓",
+    "english": "I’m very hungry",
+    "tags": [
+      "food"
+    ],
+    "jyutping": "ngo5 hou2 tou5 ngo6"
+  },
+  {
+    "id": 63,
+    "cantonese": "我口渴",
+    "english": "I’m thirsty",
+    "tags": [
+      "drink"
+    ],
+    "jyutping": "ngo5 hau2 hot3"
+  },
+  {
+    "id": 64,
+    "cantonese": "好味",
+    "english": "Tasty / Delicious",
+    "tags": [
+      "food"
+    ],
+    "jyutping": "hou2 mei6"
+  },
+  {
+    "id": 65,
+    "cantonese": "唔好辣",
+    "english": "Not spicy, please",
+    "tags": [
+      "food",
+      "restaurant",
+      "polite"
+    ],
+    "jyutping": "m4 hou2 laat6"
+  },
+  {
+    "id": 66,
+    "cantonese": "少糖",
+    "english": "Less sugar",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "siu2 tong4"
+  },
+  {
+    "id": 67,
+    "cantonese": "少冰",
+    "english": "Less ice",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "siu2 bing1"
+  },
+  {
+    "id": 68,
+    "cantonese": "打包，唔該",
+    "english": "Takeaway, please",
+    "tags": [
+      "restaurant",
+      "food",
+      "polite"
+    ],
+    "jyutping": "daa2 baau1, m4 goi1"
+  },
+  {
+    "id": 69,
+    "cantonese": "埋單，唔該",
+    "english": "Bill, please",
+    "tags": [
+      "restaurant",
+      "money",
+      "polite"
+    ],
+    "jyutping": "maai4 daan1, m4 goi1"
+  },
+  {
+    "id": 70,
+    "cantonese": "可以外賣嗎？",
+    "english": "Is takeaway available?",
+    "tags": [
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "ho2 ji5 ngoi6 maai6 maa3"
+  },
+  {
+    "id": 71,
+    "cantonese": "我想要水",
+    "english": "I’d like water",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 seoi2"
+  },
+  {
+    "id": 72,
+    "cantonese": "我想要茶",
+    "english": "I’d like tea",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 caa4"
+  },
+  {
+    "id": 73,
+    "cantonese": "我想要咖啡",
+    "english": "I’d like coffee",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 gaa3 fe1"
+  },
+  {
+    "id": 74,
+    "cantonese": "我想要啤酒",
+    "english": "I’d like beer",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 be1 zau2"
+  },
+  {
+    "id": 75,
+    "cantonese": "我想要果汁",
+    "english": "I’d like juice",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 gwo2 zap1"
+  },
+  {
+    "id": 76,
+    "cantonese": "我想要牛奶",
+    "english": "I’d like milk",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 ngau4 naai5"
+  },
+  {
+    "id": 77,
+    "cantonese": "我想要飯",
+    "english": "I’d like rice",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 faan6"
+  },
+  {
+    "id": 78,
+    "cantonese": "我想要麵",
+    "english": "I’d like noodles",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 min6"
+  },
+  {
+    "id": 79,
+    "cantonese": "我想要點心",
+    "english": "I’d like dim sum",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 dim2 sam1"
+  },
+  {
+    "id": 80,
+    "cantonese": "我想要餃子",
+    "english": "I’d like dumplings",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3 gaau2 zi2"
+  },
+  {
+    "id": 81,
+    "cantonese": "有冇齋菜？",
+    "english": "Do you have vegetarian dishes?",
+    "tags": [
+      "food",
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 zaai1 coi3"
+  },
+  {
+    "id": 82,
+    "cantonese": "唔好落花生",
+    "english": "No peanuts please",
+    "tags": [
+      "food",
+      "restaurant",
+      "health"
+    ],
+    "jyutping": "m4 hou2 lok6 faa1 sang1"
+  },
+  {
+    "id": 83,
+    "cantonese": "我對花生過敏",
+    "english": "I’m allergic to peanuts",
+    "tags": [
+      "health",
+      "restaurant"
+    ],
+    "jyutping": "ngo5 deoi3 faa1 sang1 gwo3 man5"
+  },
+  {
+    "id": 84,
+    "cantonese": "有冇推薦？",
+    "english": "Any recommendations?",
+    "tags": [
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 teoi1 zin3"
+  },
+  {
+    "id": 85,
+    "cantonese": "幫我加啲水，唔該",
+    "english": "More water, please",
+    "tags": [
+      "restaurant",
+      "polite"
+    ],
+    "jyutping": "bong1 ngo5 gaa1 di1 seoi2, m4 goi1"
+  },
+  {
+    "id": 86,
+    "cantonese": "唔該畀張餐牌",
+    "english": "Menu, please",
+    "tags": [
+      "restaurant",
+      "polite"
+    ],
+    "jyutping": "m4 goi1 bei2 zoeng1 caan1 paai4"
+  },
+  {
+    "id": 87,
+    "cantonese": "好食",
+    "english": "It’s delicious",
+    "tags": [
+      "food"
+    ],
+    "jyutping": "hou2 sik6"
+  },
+  {
+    "id": 88,
+    "cantonese": "唔好太鹹",
+    "english": "Not too salty",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "m4 hou2 taai3 haam4"
+  },
+  {
+    "id": 89,
+    "cantonese": "唔好太甜",
+    "english": "Not too sweet",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "m4 hou2 taai3 tim4"
+  },
+  {
+    "id": 90,
+    "cantonese": "好味道，謝謝",
+    "english": "Tastes great, thanks",
+    "tags": [
+      "food",
+      "polite"
+    ],
+    "jyutping": "hou2 mei6 dou6, ze6 ze6"
+  },
+  {
+    "id": 91,
+    "cantonese": "幾多錢？",
+    "english": "How much is it?",
+    "tags": [
+      "money",
+      "shopping",
+      "question"
+    ],
+    "jyutping": "gei2 do1 cin2"
+  },
+  {
+    "id": 92,
+    "cantonese": "可以平啲嗎？",
+    "english": "Can it be cheaper?",
+    "tags": [
+      "shopping",
+      "money",
+      "polite"
+    ],
+    "jyutping": "ho2 ji5 peng4 di1 maa3"
+  },
+  {
+    "id": 93,
+    "cantonese": "太貴喇",
+    "english": "It’s too expensive",
+    "tags": [
+      "shopping",
+      "money"
+    ],
+    "jyutping": "taai3 gwai3 laa3"
+  },
+  {
+    "id": 94,
+    "cantonese": "有冇折扣？",
+    "english": "Any discount?",
+    "tags": [
+      "shopping",
+      "money",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 zit3 kau3"
+  },
+  {
+    "id": 95,
+    "cantonese": "我淨係睇下",
+    "english": "I’m just looking",
+    "tags": [
+      "shopping"
+    ],
+    "jyutping": "ngo5 zing6 hai6 tai2 haa5"
+  },
+  {
+    "id": 96,
+    "cantonese": "有冇其他顏色？",
+    "english": "Do you have other colors?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 kei4 taa1 ngaan4 sik1"
+  },
+  {
+    "id": 97,
+    "cantonese": "有冇大一號？",
+    "english": "Do you have a larger size?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 daai6 jat1 hou6"
+  },
+  {
+    "id": 98,
+    "cantonese": "我想試吓",
+    "english": "I’d like to try",
+    "tags": [
+      "shopping"
+    ],
+    "jyutping": "ngo5 soeng2 si3 haa5"
+  },
+  {
+    "id": 99,
+    "cantonese": "呢個幾多錢？",
+    "english": "How much is this?",
+    "tags": [
+      "shopping",
+      "money",
+      "question"
+    ],
+    "jyutping": "ne1 go3 gei2 do1 cin2"
+  },
+  {
+    "id": 100,
+    "cantonese": "嗰個呢？",
+    "english": "What about that one?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "go2 go3 ne1"
+  },
+  {
+    "id": 101,
+    "cantonese": "可唔可以刷卡？",
+    "english": "Can I pay by card?",
+    "tags": [
+      "money",
+      "shopping",
+      "question"
+    ],
+    "jyutping": "ho2 m4 ho2 ji5 caat3 kaa1"
+  },
+  {
+    "id": 102,
+    "cantonese": "收唔收現金？",
+    "english": "Do you take cash?",
+    "tags": [
+      "money",
+      "shopping",
+      "question"
+    ],
+    "jyutping": "sau1 m4 sau1 jin6 gam1"
+  },
+  {
+    "id": 103,
+    "cantonese": "有冇轉賬？",
+    "english": "Do you accept bank transfer?",
+    "tags": [
+      "money",
+      "shopping",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 zyun3 zoeng3"
+  },
+  {
+    "id": 104,
+    "cantonese": "我畀唔到現金",
+    "english": "I can’t pay cash",
+    "tags": [
+      "money",
+      "shopping"
+    ],
+    "jyutping": "ngo5 bei2 m4 dou3 jin6 gam1"
+  },
+  {
+    "id": 105,
+    "cantonese": "找續，唔該",
+    "english": "Change, please",
+    "tags": [
+      "money",
+      "polite"
+    ],
+    "jyutping": "zaau2 zuk6, m4 goi1"
+  },
+  {
+    "id": 106,
+    "cantonese": "可以畀收據嗎？",
+    "english": "Can I have a receipt?",
+    "tags": [
+      "money",
+      "shopping",
+      "polite"
+    ],
+    "jyutping": "ho2 ji5 bei2 sau1 geoi3 maa3"
+  },
+  {
+    "id": 107,
+    "cantonese": "唔該開發票",
+    "english": "Invoice, please",
+    "tags": [
+      "money",
+      "shopping",
+      "polite"
+    ],
+    "jyutping": "m4 goi1 hoi1 faat3 piu3"
+  },
+  {
+    "id": 108,
+    "cantonese": "我想退貨",
+    "english": "I’d like to return this",
+    "tags": [
+      "shopping"
+    ],
+    "jyutping": "ngo5 soeng2 teoi3 fo3"
+  },
+  {
+    "id": 109,
+    "cantonese": "有保養嗎？",
+    "english": "Is there a warranty?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "jau5 bou2 joeng5 maa3"
+  },
+  {
+    "id": 110,
+    "cantonese": "幾時送到？",
+    "english": "When will it be delivered?",
+    "tags": [
+      "shopping",
+      "time",
+      "question"
+    ],
+    "jyutping": "gei2 si4 sung3 dou3"
+  },
+  {
+    "id": 111,
+    "cantonese": "廁所喺邊？",
+    "english": "Where is the toilet?",
+    "tags": [
+      "location",
+      "question",
+      "travel"
+    ],
+    "jyutping": "ci3 so2 hai2 bin1"
+  },
+  {
+    "id": 112,
+    "cantonese": "地鐵站喺邊？",
+    "english": "Where is the MTR station?",
+    "tags": [
+      "location",
+      "question",
+      "transport"
+    ],
+    "jyutping": "dei6 tit3 zaam6 hai2 bin1"
+  },
+  {
+    "id": 113,
+    "cantonese": "巴士站喺邊度？",
+    "english": "Where is the bus stop?",
+    "tags": [
+      "location",
+      "question",
+      "transport"
+    ],
+    "jyutping": "baa1 si6 zaam6 hai2 bin1 dou6"
+  },
+  {
+    "id": 114,
+    "cantonese": "我點樣去機場？",
+    "english": "How do I get to the airport?",
+    "tags": [
+      "travel",
+      "transport",
+      "question"
+    ],
+    "jyutping": "ngo5 dim2 joeng6 heoi3 gei1 coeng4"
+  },
+  {
+    "id": 115,
+    "cantonese": "搭邊條線？",
+    "english": "Which line should I take?",
+    "tags": [
+      "transport",
+      "question"
+    ],
+    "jyutping": "daap3 bin1 tiu4 sin3"
+  },
+  {
+    "id": 116,
+    "cantonese": "要幾耐到？",
+    "english": "How long does it take?",
+    "tags": [
+      "travel",
+      "question",
+      "time"
+    ],
+    "jyutping": "jiu3 gei2 noi6 dou3"
+  },
+  {
+    "id": 117,
+    "cantonese": "可唔可以行路去？",
+    "english": "Can I walk there?",
+    "tags": [
+      "travel",
+      "question",
+      "location"
+    ],
+    "jyutping": "ho2 m4 ho2 ji5 haang4 lou6 heoi3"
+  },
+  {
+    "id": 118,
+    "cantonese": "喺前面轉左",
+    "english": "Turn left ahead",
+    "tags": [
+      "direction"
+    ],
+    "jyutping": "hai2 cin4 min6 zyun3 zo2"
+  },
+  {
+    "id": 119,
+    "cantonese": "喺前面轉右",
+    "english": "Turn right ahead",
+    "tags": [
+      "direction"
+    ],
+    "jyutping": "hai2 cin4 min6 zyun3 jau6"
+  },
+  {
+    "id": 120,
+    "cantonese": "直行",
+    "english": "Go straight",
+    "tags": [
+      "direction"
+    ],
+    "jyutping": "zik6 haang4"
+  },
+  {
+    "id": 121,
+    "cantonese": "停喺呢度",
+    "english": "Stop here",
+    "tags": [
+      "transport",
+      "travel"
+    ],
+    "jyutping": "ting4 hai2 ne1 dou6"
+  },
+  {
+    "id": 122,
+    "cantonese": "我想去（地方）",
+    "english": "I want to go to (place)",
+    "tags": [
+      "travel",
+      "transport"
+    ],
+    "jyutping": "ngo5 soeng2 heoi3 (dei6 fong1)"
+  },
+  {
+    "id": 123,
+    "cantonese": "搭快線定慢線？",
+    "english": "Express or local line?",
+    "tags": [
+      "transport",
+      "question"
+    ],
+    "jyutping": "daap3 faai3 sin3 ding6 maan6 sin3"
+  },
+  {
+    "id": 124,
+    "cantonese": "幫我叫的士，唔該",
+    "english": "Please call a taxi for me",
+    "tags": [
+      "transport",
+      "polite"
+    ],
+    "jyutping": "bong1 ngo5 giu3 dik1 si6, m4 goi1"
+  },
+  {
+    "id": 125,
+    "cantonese": "可唔可以幫我指路？",
+    "english": "Could you show me the way?",
+    "tags": [
+      "travel",
+      "polite",
+      "question"
+    ],
+    "jyutping": "ho2 m4 ho2 ji5 bong1 ngo5 zi2 lou6"
+  },
+  {
+    "id": 126,
+    "cantonese": "遲啲先",
+    "english": "Later",
+    "tags": [
+      "time",
+      "daily"
+    ],
+    "jyutping": "ci4 di1 sin1"
+  },
+  {
+    "id": 127,
+    "cantonese": "快啲啦",
+    "english": "Hurry up",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "faai3 di1 laa1"
+  },
+  {
+    "id": 128,
+    "cantonese": "小心啲",
+    "english": "Be careful",
+    "tags": [
+      "daily",
+      "emergency"
+    ],
+    "jyutping": "siu2 sam1 di1"
+  },
+  {
+    "id": 129,
+    "cantonese": "唔該借電話",
+    "english": "May I borrow your phone?",
+    "tags": [
+      "polite",
+      "phone"
+    ],
+    "jyutping": "m4 goi1 ze3 din6 waa2"
+  },
+  {
+    "id": 130,
+    "cantonese": "你電話幾多號？",
+    "english": "What’s your phone number?",
+    "tags": [
+      "phone",
+      "question"
+    ],
+    "jyutping": "nei5 din6 waa2 gei2 do1 hou6"
+  },
+  {
+    "id": 131,
+    "cantonese": "你住邊度？",
+    "english": "Where do you live?",
+    "tags": [
+      "smalltalk",
+      "question"
+    ],
+    "jyutping": "nei5 zyu6 bin1 dou6"
+  },
+  {
+    "id": 132,
+    "cantonese": "我住喺香港",
+    "english": "I live in Hong Kong",
+    "tags": [
+      "smalltalk"
+    ],
+    "jyutping": "ngo5 zyu6 hai2 hoeng1 gong2"
+  },
+  {
+    "id": 133,
+    "cantonese": "我屋企喺（地點）",
+    "english": "My home is in (location)",
+    "tags": [
+      "home",
+      "location"
+    ],
+    "jyutping": "ngo5 uk1 kei2 hai2 (dei6 dim2)"
+  },
+  {
+    "id": 134,
+    "cantonese": "呢度好近",
+    "english": "It’s nearby",
+    "tags": [
+      "location"
+    ],
+    "jyutping": "ne1 dou6 hou2 gan6"
+  },
+  {
+    "id": 135,
+    "cantonese": "好遠呀",
+    "english": "It’s far",
+    "tags": [
+      "location"
+    ],
+    "jyutping": "hou2 jyun5 aa3"
+  },
+  {
+    "id": 136,
+    "cantonese": "上樓",
+    "english": "Go upstairs",
+    "tags": [
+      "direction"
+    ],
+    "jyutping": "soeng5 lau4"
+  },
+  {
+    "id": 137,
+    "cantonese": "落樓",
+    "english": "Go downstairs",
+    "tags": [
+      "direction"
+    ],
+    "jyutping": "lok6 lau4"
+  },
+  {
+    "id": 138,
+    "cantonese": "搭電梯",
+    "english": "Take the elevator",
+    "tags": [
+      "daily",
+      "location"
+    ],
+    "jyutping": "daap3 din6 tai1"
+  },
+  {
+    "id": 139,
+    "cantonese": "搭扶手電梯",
+    "english": "Take the escalator",
+    "tags": [
+      "daily",
+      "location"
+    ],
+    "jyutping": "daap3 fu4 sau2 din6 tai1"
+  },
+  {
+    "id": 140,
+    "cantonese": "出門口",
+    "english": "Go out the door",
+    "tags": [
+      "direction"
+    ],
+    "jyutping": "ceot1 mun4 hau2"
+  },
+  {
+    "id": 141,
+    "cantonese": "入嚟",
+    "english": "Come in",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "jap6 lei4"
+  },
+  {
+    "id": 142,
+    "cantonese": "坐低",
+    "english": "Sit down",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "co5 dai1"
+  },
+  {
+    "id": 143,
+    "cantonese": "企起身",
+    "english": "Stand up",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "kei5 hei2 san1"
+  },
+  {
+    "id": 144,
+    "cantonese": "等陣先",
+    "english": "Wait a moment",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "dang2 zan6 sin1"
+  },
+  {
+    "id": 145,
+    "cantonese": "等埋我",
+    "english": "Wait for me",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "dang2 maai4 ngo5"
+  },
+  {
+    "id": 146,
+    "cantonese": "跟我嚟",
+    "english": "Follow me",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "gan1 ngo5 lei4"
+  },
+  {
+    "id": 147,
+    "cantonese": "畀我睇下",
+    "english": "Let me see",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "bei2 ngo5 tai2 haa5"
+  },
+  {
+    "id": 148,
+    "cantonese": "聽住先",
+    "english": "Listen first",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "teng1 zyu6 sin1"
+  },
+  {
+    "id": 149,
+    "cantonese": "記住",
+    "english": "Remember",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "gei3 zyu6"
+  },
+  {
+    "id": 150,
+    "cantonese": "小心門縫",
+    "english": "Watch the gap",
+    "tags": [
+      "transport",
+      "daily"
+    ],
+    "jyutping": "siu2 sam1 mun4 fung6"
+  },
+  {
+    "id": 151,
+    "cantonese": "我返工",
+    "english": "I’m going to work",
+    "tags": [
+      "work",
+      "daily"
+    ],
+    "jyutping": "ngo5 faan1 gung1"
+  },
+  {
+    "id": 152,
+    "cantonese": "我放工",
+    "english": "I’m off work",
+    "tags": [
+      "work",
+      "daily"
+    ],
+    "jyutping": "ngo5 fong3 gung1"
+  },
+  {
+    "id": 153,
+    "cantonese": "我返學",
+    "english": "I’m going to class",
+    "tags": [
+      "study",
+      "daily"
+    ],
+    "jyutping": "ngo5 faan1 hok6"
+  },
+  {
+    "id": 154,
+    "cantonese": "我考試",
+    "english": "I have an exam",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "ngo5 haau2 si3"
+  },
+  {
+    "id": 155,
+    "cantonese": "加油",
+    "english": "Keep it up / You got this",
+    "tags": [
+      "work",
+      "study",
+      "emotion"
+    ],
+    "jyutping": "gaa1 jau4"
+  },
+  {
+    "id": 156,
+    "cantonese": "做功課",
+    "english": "Do homework",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "zou6 gung1 fo3"
+  },
+  {
+    "id": 157,
+    "cantonese": "做嘢",
+    "english": "Work (do things)",
+    "tags": [
+      "work"
+    ],
+    "jyutping": "zou6 je5"
+  },
+  {
+    "id": 158,
+    "cantonese": "開會",
+    "english": "Have a meeting",
+    "tags": [
+      "work"
+    ],
+    "jyutping": "hoi1 wui2"
+  },
+  {
+    "id": 159,
+    "cantonese": "遲到咗",
+    "english": "I’m late",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "jyutping": "ci4 dou3 zo2"
+  },
+  {
+    "id": 160,
+    "cantonese": "我請假",
+    "english": "I’m taking leave",
+    "tags": [
+      "work"
+    ],
+    "jyutping": "ngo5 cing2 gaa3"
+  },
+  {
+    "id": 161,
+    "cantonese": "同事",
+    "english": "Colleague",
+    "tags": [
+      "work"
+    ],
+    "jyutping": "tung4 si6"
+  },
+  {
+    "id": 162,
+    "cantonese": "上司",
+    "english": "Boss / Supervisor",
+    "tags": [
+      "work"
+    ],
+    "jyutping": "soeng5 si1"
+  },
+  {
+    "id": 163,
+    "cantonese": "客人",
+    "english": "Customer",
+    "tags": [
+      "work"
+    ],
+    "jyutping": "haak3 jan4"
+  },
+  {
+    "id": 164,
+    "cantonese": "同學",
+    "english": "Classmate",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "tung4 hok6"
+  },
+  {
+    "id": 165,
+    "cantonese": "老師",
+    "english": "Teacher",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "lou5 si1"
+  },
+  {
+    "id": 166,
+    "cantonese": "學生",
+    "english": "Student",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "hok6 saang1"
+  },
+  {
+    "id": 167,
+    "cantonese": "功課做咗未？",
+    "english": "Did you do your homework?",
+    "tags": [
+      "study",
+      "question"
+    ],
+    "jyutping": "gung1 fo3 zou6 zo2 mei6"
+  },
+  {
+    "id": 168,
+    "cantonese": "交功課",
+    "english": "Hand in homework",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "gaau1 gung1 fo3"
+  },
+  {
+    "id": 169,
+    "cantonese": "小息",
+    "english": "Break / Recess",
+    "tags": [
+      "study",
+      "work"
+    ],
+    "jyutping": "siu2 sik1"
+  },
+  {
+    "id": 170,
+    "cantonese": "食晏",
+    "english": "Have lunch",
+    "tags": [
+      "daily",
+      "food"
+    ],
+    "jyutping": "sik6 aan3"
+  },
+  {
+    "id": 171,
+    "cantonese": "食早餐",
+    "english": "Have breakfast",
+    "tags": [
+      "daily",
+      "food"
+    ],
+    "jyutping": "sik6 zou2 caan1"
+  },
+  {
+    "id": 172,
+    "cantonese": "食晚飯",
+    "english": "Have dinner",
+    "tags": [
+      "daily",
+      "food"
+    ],
+    "jyutping": "sik6 maan5 faan6"
+  },
+  {
+    "id": 173,
+    "cantonese": "飲杯茶",
+    "english": "Have a cup of tea",
+    "tags": [
+      "drink",
+      "daily"
+    ],
+    "jyutping": "jam2 bui1 caa4"
+  },
+  {
+    "id": 174,
+    "cantonese": "飲杯咖啡",
+    "english": "Have a cup of coffee",
+    "tags": [
+      "drink",
+      "daily"
+    ],
+    "jyutping": "jam2 bui1 gaa3 fe1"
+  },
+  {
+    "id": 175,
+    "cantonese": "我唔食牛",
+    "english": "I don’t eat beef",
+    "tags": [
+      "food",
+      "health"
+    ],
+    "jyutping": "ngo5 m4 sik6 ngau4"
+  },
+  {
+    "id": 176,
+    "cantonese": "我素食",
+    "english": "I’m vegetarian",
+    "tags": [
+      "food",
+      "health"
+    ],
+    "jyutping": "ngo5 sou3 sik6"
+  },
+  {
+    "id": 177,
+    "cantonese": "食唔晒",
+    "english": "I can’t finish (the food)",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "sik6 m4 saai3"
+  },
+  {
+    "id": 178,
+    "cantonese": "有冇紙巾？",
+    "english": "Do you have tissues?",
+    "tags": [
+      "daily",
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 zi2 gan1"
+  },
+  {
+    "id": 179,
+    "cantonese": "借把叉，唔該",
+    "english": "May I borrow a fork?",
+    "tags": [
+      "restaurant",
+      "polite"
+    ],
+    "jyutping": "ze3 baa2 caa1, m4 goi1"
+  },
+  {
+    "id": 180,
+    "cantonese": "好飽",
+    "english": "I’m full",
+    "tags": [
+      "food"
+    ],
+    "jyutping": "hou2 baau2"
+  },
+  {
+    "id": 181,
+    "cantonese": "熱",
+    "english": "Hot (weather / temperature)",
+    "tags": [
+      "weather",
+      "daily"
+    ],
+    "jyutping": "jit6"
+  },
+  {
+    "id": 182,
+    "cantonese": "凍",
+    "english": "Cold (weather / temperature)",
+    "tags": [
+      "weather",
+      "daily"
+    ],
+    "jyutping": "dung3"
+  },
+  {
+    "id": 183,
+    "cantonese": "出太陽",
+    "english": "It’s sunny",
+    "tags": [
+      "weather"
+    ],
+    "jyutping": "ceot1 taai3 joeng4"
+  },
+  {
+    "id": 184,
+    "cantonese": "落雨",
+    "english": "It’s raining",
+    "tags": [
+      "weather"
+    ],
+    "jyutping": "lok6 jyu5"
+  },
+  {
+    "id": 185,
+    "cantonese": "打風",
+    "english": "There’s a typhoon",
+    "tags": [
+      "weather",
+      "emergency"
+    ],
+    "jyutping": "daa2 fung1"
+  },
+  {
+    "id": 186,
+    "cantonese": "好焗",
+    "english": "It’s stuffy/humid",
+    "tags": [
+      "weather"
+    ],
+    "jyutping": "hou2 guk6"
+  },
+  {
+    "id": 187,
+    "cantonese": "開冷氣",
+    "english": "Turn on the AC",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "hoi1 laang5 hei3"
+  },
+  {
+    "id": 188,
+    "cantonese": "開窗",
+    "english": "Open the window",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "hoi1 coeng1"
+  },
+  {
+    "id": 189,
+    "cantonese": "關窗",
+    "english": "Close the window",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "gwaan1 coeng1"
+  },
+  {
+    "id": 190,
+    "cantonese": "帶雨傘",
+    "english": "Bring an umbrella",
+    "tags": [
+      "weather",
+      "daily"
+    ],
+    "jyutping": "daai3 jyu5 saan3"
+  },
+  {
+    "id": 191,
+    "cantonese": "我病咗",
+    "english": "I’m sick",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "ngo5 beng6 zo2"
+  },
+  {
+    "id": 192,
+    "cantonese": "我唔舒服",
+    "english": "I don’t feel well",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "ngo5 m4 syu1 fuk6"
+  },
+  {
+    "id": 193,
+    "cantonese": "我發燒",
+    "english": "I have a fever",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "ngo5 faat3 siu1"
+  },
+  {
+    "id": 194,
+    "cantonese": "我咳嗽",
+    "english": "I’m coughing",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "ngo5 kat3 sau3"
+  },
+  {
+    "id": 195,
+    "cantonese": "肚痛",
+    "english": "Stomachache",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "tou5 tung3"
+  },
+  {
+    "id": 196,
+    "cantonese": "頭痛",
+    "english": "Headache",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "tau4 tung3"
+  },
+  {
+    "id": 197,
+    "cantonese": "我要睇醫生",
+    "english": "I need to see a doctor",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "ngo5 jiu3 tai2 ji1 sang1"
+  },
+  {
+    "id": 198,
+    "cantonese": "藥房喺邊度？",
+    "english": "Where is the pharmacy?",
+    "tags": [
+      "health",
+      "location",
+      "question"
+    ],
+    "jyutping": "joek6 fong4 hai2 bin1 dou6"
+  },
+  {
+    "id": 199,
+    "cantonese": "食藥",
+    "english": "Take medicine",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "sik6 joek6"
+  },
+  {
+    "id": 200,
+    "cantonese": "保重身體",
+    "english": "Take care of your health",
+    "tags": [
+      "health",
+      "polite"
+    ],
+    "jyutping": "bou2 zung6 san1 tai2"
+  },
+  {
+    "id": 201,
+    "cantonese": "開心",
+    "english": "Happy",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "hoi1 sam1"
+  },
+  {
+    "id": 202,
+    "cantonese": "唔開心",
+    "english": "Unhappy",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "m4 hoi1 sam1"
+  },
+  {
+    "id": 203,
+    "cantonese": "緊張",
+    "english": "Nervous",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "gan2 zoeng1"
+  },
+  {
+    "id": 204,
+    "cantonese": "攰",
+    "english": "Tired",
+    "tags": [
+      "emotion",
+      "health"
+    ],
+    "jyutping": "gui6"
+  },
+  {
+    "id": 205,
+    "cantonese": "攰到爆",
+    "english": "Exhausted",
+    "tags": [
+      "emotion",
+      "health"
+    ],
+    "jyutping": "gui6 dou3 baau3"
+  },
+  {
+    "id": 206,
+    "cantonese": "肚餓",
+    "english": "Hungry",
+    "tags": [
+      "emotion",
+      "food"
+    ],
+    "jyutping": "tou5 ngo6"
+  },
+  {
+    "id": 207,
+    "cantonese": "口渴",
+    "english": "Thirsty",
+    "tags": [
+      "emotion",
+      "drink"
+    ],
+    "jyutping": "hau2 hot3"
+  },
+  {
+    "id": 208,
+    "cantonese": "好驚",
+    "english": "Scared",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "hou2 geng1"
+  },
+  {
+    "id": 209,
+    "cantonese": "嬲",
+    "english": "Angry",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "nau1"
+  },
+  {
+    "id": 210,
+    "cantonese": "放鬆啲",
+    "english": "Relax",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "fong3 sung1 di1"
+  },
+  {
+    "id": 211,
+    "cantonese": "我屋企",
+    "english": "My home",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "ngo5 uk1 kei2"
+  },
+  {
+    "id": 212,
+    "cantonese": "客廳",
+    "english": "Living room",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "haak3 teng1"
+  },
+  {
+    "id": 213,
+    "cantonese": "睡房",
+    "english": "Bedroom",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "seoi6 fong4"
+  },
+  {
+    "id": 214,
+    "cantonese": "廚房",
+    "english": "Kitchen",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "cyu4 fong4"
+  },
+  {
+    "id": 215,
+    "cantonese": "洗手間",
+    "english": "Bathroom",
+    "tags": [
+      "home",
+      "location"
+    ],
+    "jyutping": "sai2 sau2 gaan1"
+  },
+  {
+    "id": 216,
+    "cantonese": "冰箱",
+    "english": "Fridge",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "bing1 soeng1"
+  },
+  {
+    "id": 217,
+    "cantonese": "微波爐",
+    "english": "Microwave",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "mei4 bo1 lou4"
+  },
+  {
+    "id": 218,
+    "cantonese": "電視",
+    "english": "TV",
+    "tags": [
+      "home",
+      "tech"
+    ],
+    "jyutping": "din6 si6"
+  },
+  {
+    "id": 219,
+    "cantonese": "洗衣機",
+    "english": "Washing machine",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "sai2 ji1 gei1"
+  },
+  {
+    "id": 220,
+    "cantonese": "冷氣機",
+    "english": "Air conditioner",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "laang5 hei3 gei1"
+  },
+  {
+    "id": 221,
+    "cantonese": "開燈",
+    "english": "Turn on the light",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "hoi1 dang1"
+  },
+  {
+    "id": 222,
+    "cantonese": "關燈",
+    "english": "Turn off the light",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "gwaan1 dang1"
+  },
+  {
+    "id": 223,
+    "cantonese": "開門",
+    "english": "Open the door",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "hoi1 mun4"
+  },
+  {
+    "id": 224,
+    "cantonese": "閂門",
+    "english": "Close the door",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "saan1 mun4"
+  },
+  {
+    "id": 225,
+    "cantonese": "有冇Wi-Fi？",
+    "english": "Do you have Wi‑Fi?",
+    "tags": [
+      "tech",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 Wi-Fi"
+  },
+  {
+    "id": 226,
+    "cantonese": "密碼係乜嘢？",
+    "english": "What’s the password?",
+    "tags": [
+      "tech",
+      "question"
+    ],
+    "jyutping": "mat6 maa5 hai6 mat1 je5"
+  },
+  {
+    "id": 227,
+    "cantonese": "我上唔到網",
+    "english": "I can’t get online",
+    "tags": [
+      "tech"
+    ],
+    "jyutping": "ngo5 soeng6 m4 dou3 mong5"
+  },
+  {
+    "id": 228,
+    "cantonese": "部電話冇電",
+    "english": "My phone is out of battery",
+    "tags": [
+      "tech",
+      "phone"
+    ],
+    "jyutping": "bou6 din6 waa2 mou5 din6"
+  },
+  {
+    "id": 229,
+    "cantonese": "可以充電嗎？",
+    "english": "Can I charge it?",
+    "tags": [
+      "tech",
+      "polite",
+      "question"
+    ],
+    "jyutping": "ho2 ji5 cung1 din6 maa3"
+  },
+  {
+    "id": 230,
+    "cantonese": "借個充電器，唔該",
+    "english": "Borrow a charger, please",
+    "tags": [
+      "tech",
+      "polite"
+    ],
+    "jyutping": "ze3 go3 cung1 din6 hei3, m4 goi1"
+  },
+  {
+    "id": 231,
+    "cantonese": "影相",
+    "english": "Take a photo",
+    "tags": [
+      "daily",
+      "tech"
+    ],
+    "jyutping": "jing2 soeng2"
+  },
+  {
+    "id": 232,
+    "cantonese": "幫我影張相",
+    "english": "Please take a photo for me",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "bong1 ngo5 jing2 zoeng1 soeng2"
+  },
+  {
+    "id": 233,
+    "cantonese": "我唔記得咗",
+    "english": "I forgot",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 m4 gei3 dak1 zo2"
+  },
+  {
+    "id": 234,
+    "cantonese": "我記得",
+    "english": "I remember",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 gei3 dak1"
+  },
+  {
+    "id": 235,
+    "cantonese": "我唔肯定",
+    "english": "I’m not sure",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 m4 hang2 ding6"
+  },
+  {
+    "id": 236,
+    "cantonese": "我覺得係",
+    "english": "I think so",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 gok3 dak1 hai6"
+  },
+  {
+    "id": 237,
+    "cantonese": "我覺得唔係",
+    "english": "I don’t think so",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 gok3 dak1 m4 hai6"
+  },
+  {
+    "id": 238,
+    "cantonese": "算啦",
+    "english": "Forget it / Never mind",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "syun3 laa1"
+  },
+  {
+    "id": 239,
+    "cantonese": "唔好意思，借過",
+    "english": "Excuse me, let me pass",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "m4 hou2 ji3 si1, ze3 gwo3"
+  },
+  {
+    "id": 240,
+    "cantonese": "唔該放低",
+    "english": "Please put it down",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "m4 goi1 fong3 dai1"
+  },
+  {
+    "id": 241,
+    "cantonese": "呢個係乜嘢？",
+    "english": "What is this?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "ne1 go3 hai6 mat1 je5"
+  },
+  {
+    "id": 242,
+    "cantonese": "你點睇？",
+    "english": "What do you think?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "nei5 dim2 tai2"
+  },
+  {
+    "id": 243,
+    "cantonese": "點解？",
+    "english": "Why?",
+    "tags": [
+      "question"
+    ],
+    "jyutping": "dim2 gaai2"
+  },
+  {
+    "id": 244,
+    "cantonese": "點樣做？",
+    "english": "How to do it?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "dim2 joeng6 zou6"
+  },
+  {
+    "id": 245,
+    "cantonese": "有冇建議？",
+    "english": "Any suggestions?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "jau5 mou5 gin3 ji5"
+  },
+  {
+    "id": 246,
+    "cantonese": "邊個？",
+    "english": "Who?",
+    "tags": [
+      "question"
+    ],
+    "jyutping": "bin1 go3"
+  },
+  {
+    "id": 247,
+    "cantonese": "邊度？",
+    "english": "Where?",
+    "tags": [
+      "question"
+    ],
+    "jyutping": "bin1 dou6"
+  },
+  {
+    "id": 248,
+    "cantonese": "幾時？",
+    "english": "When?",
+    "tags": [
+      "question"
+    ],
+    "jyutping": "gei2 si4"
+  },
+  {
+    "id": 249,
+    "cantonese": "幾多？",
+    "english": "How many / How much?",
+    "tags": [
+      "question"
+    ],
+    "jyutping": "gei2 do1"
+  },
+  {
+    "id": 250,
+    "cantonese": "點樣？",
+    "english": "How?",
+    "tags": [
+      "question"
+    ],
+    "jyutping": "dim2 joeng6"
+  },
+  {
+    "id": 251,
+    "cantonese": "可以",
+    "english": "Can / May",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ho2 ji5"
+  },
+  {
+    "id": 252,
+    "cantonese": "唔可以",
+    "english": "Cannot / May not",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "m4 ho2 ji5"
+  },
+  {
+    "id": 253,
+    "cantonese": "得",
+    "english": "Okay / Possible",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "dak1"
+  },
+  {
+    "id": 254,
+    "cantonese": "唔得",
+    "english": "Not okay / Not possible",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "m4 dak1"
+  },
+  {
+    "id": 255,
+    "cantonese": "唔該幫手",
+    "english": "Please help",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "m4 goi1 bong1 sau2"
+  },
+  {
+    "id": 256,
+    "cantonese": "冇問題",
+    "english": "No problem",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "mou5 man6 tai4"
+  },
+  {
+    "id": 257,
+    "cantonese": "當然可以",
+    "english": "Of course you can",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "dong1 jin4 ho2 ji5"
+  },
+  {
+    "id": 258,
+    "cantonese": "試吓",
+    "english": "Try it",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "si3 haa5"
+  },
+  {
+    "id": 259,
+    "cantonese": "唔使擔心",
+    "english": "Don’t worry",
+    "tags": [
+      "daily",
+      "emotion"
+    ],
+    "jyutping": "m4 sai2 daam1 sam1"
+  },
+  {
+    "id": 260,
+    "cantonese": "唔好意思，我唔清楚",
+    "english": "Sorry, I’m not sure",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "m4 hou2 ji3 si1, ngo5 m4 cing1 co2"
+  },
+  {
+    "id": 261,
+    "cantonese": "呢度可唔可以影相？",
+    "english": "Can we take photos here?",
+    "tags": [
+      "daily",
+      "question"
+    ],
+    "jyutping": "ne1 dou6 ho2 m4 ho2 ji5 jing2 soeng2"
+  },
+  {
+    "id": 262,
+    "cantonese": "可唔可以坐呢度？",
+    "english": "Can I sit here?",
+    "tags": [
+      "polite",
+      "question"
+    ],
+    "jyutping": "ho2 m4 ho2 ji5 co5 ne1 dou6"
+  },
+  {
+    "id": 263,
+    "cantonese": "我可唔可以用呢個？",
+    "english": "May I use this?",
+    "tags": [
+      "polite",
+      "question"
+    ],
+    "jyutping": "ngo5 ho2 m4 ho2 ji5 jung6 ne1 go3"
+  },
+  {
+    "id": 264,
+    "cantonese": "借用一下，唔該",
+    "english": "Let me borrow it for a bit, please",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "ze3 jung6 jat1 haa6, m4 goi1"
+  },
+  {
+    "id": 265,
+    "cantonese": "唔該排隊",
+    "english": "Please line up",
+    "tags": [
+      "daily",
+      "polite"
+    ],
+    "jyutping": "m4 goi1 paai4 deoi2"
+  },
+  {
+    "id": 266,
+    "cantonese": "唔好插隊",
+    "english": "Don’t cut in line",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "m4 hou2 caap3 deoi2"
+  },
+  {
+    "id": 267,
+    "cantonese": "唔該保持安靜",
+    "english": "Please keep quiet",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "m4 goi1 bou2 ci4 on1 zing6"
+  },
+  {
+    "id": 268,
+    "cantonese": "唔該戴口罩",
+    "english": "Please wear a mask",
+    "tags": [
+      "health",
+      "polite"
+    ],
+    "jyutping": "m4 goi1 daai3 maau3 zaau3"
+  },
+  {
+    "id": 269,
+    "cantonese": "量體溫",
+    "english": "Measure body temperature",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "loeng4 tai2 wan1"
+  },
+  {
+    "id": 270,
+    "cantonese": "消毒雙手",
+    "english": "Sanitize your hands",
+    "tags": [
+      "health"
+    ],
+    "jyutping": "siu1 duk6 soeng1 sau2"
+  },
+  {
+    "id": 271,
+    "cantonese": "我有",
+    "english": "I have",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 jau5"
+  },
+  {
+    "id": 272,
+    "cantonese": "我冇",
+    "english": "I don’t have",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 mou5"
+  },
+  {
+    "id": 273,
+    "cantonese": "你有冇？",
+    "english": "Do you have it?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "nei5 jau5 mou5"
+  },
+  {
+    "id": 274,
+    "cantonese": "邊個有？",
+    "english": "Who has it?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "bin1 go3 jau5"
+  },
+  {
+    "id": 275,
+    "cantonese": "唔使",
+    "english": "No need",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "m4 sai2"
+  },
+  {
+    "id": 276,
+    "cantonese": "要唔要？",
+    "english": "Do you want it?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "jiu3 m4 jiu3"
+  },
+  {
+    "id": 277,
+    "cantonese": "我想要",
+    "english": "I want",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 soeng2 jiu3"
+  },
+  {
+    "id": 278,
+    "cantonese": "我唔要",
+    "english": "I don’t want",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 m4 jiu3"
+  },
+  {
+    "id": 279,
+    "cantonese": "我鍾意",
+    "english": "I like it",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 zung1 ji3"
+  },
+  {
+    "id": 280,
+    "cantonese": "我唔鍾意",
+    "english": "I don’t like it",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 m4 zung1 ji3"
+  },
+  {
+    "id": 281,
+    "cantonese": "好唔好？",
+    "english": "Is it okay?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "hou2 m4 hou2"
+  },
+  {
+    "id": 282,
+    "cantonese": "好呀",
+    "english": "Okay / Sounds good",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "hou2 aa3"
+  },
+  {
+    "id": 283,
+    "cantonese": "唔好呀",
+    "english": "No / Better not",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "m4 hou2 aa3"
+  },
+  {
+    "id": 284,
+    "cantonese": "咁樣得唔得？",
+    "english": "Does this work?",
+    "tags": [
+      "question",
+      "daily"
+    ],
+    "jyutping": "gam3 joeng6 dak1 m4 dak1"
+  },
+  {
+    "id": 285,
+    "cantonese": "差唔多啦",
+    "english": "Almost / That’s about it",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "caa1 m4 do1 laa1"
+  },
+  {
+    "id": 286,
+    "cantonese": "算數啦",
+    "english": "Let’s drop it / Forget it",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "syun3 sou3 laa1"
+  },
+  {
+    "id": 287,
+    "cantonese": "好似",
+    "english": "It seems / Looks like",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "hou2 ci5"
+  },
+  {
+    "id": 288,
+    "cantonese": "應該",
+    "english": "Should / Probably",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "jing1 goi1"
+  },
+  {
+    "id": 289,
+    "cantonese": "一定",
+    "english": "Definitely / Must",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "jat1 ding6"
+  },
+  {
+    "id": 290,
+    "cantonese": "未必",
+    "english": "Maybe not / Not necessarily",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "mei6 bit1"
+  },
+  {
+    "id": 291,
+    "cantonese": "有啲難",
+    "english": "It’s a bit difficult",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "jau5 di1 naan4"
+  },
+  {
+    "id": 292,
+    "cantonese": "唔太難",
+    "english": "Not too difficult",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "m4 taai3 naan4"
+  },
+  {
+    "id": 293,
+    "cantonese": "容易",
+    "english": "Easy",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "jung4 ji6"
+  },
+  {
+    "id": 294,
+    "cantonese": "麻煩",
+    "english": "Troublesome",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "maa4 faan4"
+  },
+  {
+    "id": 295,
+    "cantonese": "方便",
+    "english": "Convenient",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "fong1 bin6"
+  },
+  {
+    "id": 296,
+    "cantonese": "抵",
+    "english": "Worth it / Good value",
+    "tags": [
+      "shopping",
+      "daily"
+    ],
+    "jyutping": "dai2"
+  },
+  {
+    "id": 297,
+    "cantonese": "唔抵",
+    "english": "Not worth it",
+    "tags": [
+      "shopping",
+      "daily"
+    ],
+    "jyutping": "m4 dai2"
+  },
+  {
+    "id": 298,
+    "cantonese": "好貴",
+    "english": "Very expensive",
+    "tags": [
+      "shopping",
+      "money"
+    ],
+    "jyutping": "hou2 gwai3"
+  },
+  {
+    "id": 299,
+    "cantonese": "好平",
+    "english": "Very cheap",
+    "tags": [
+      "shopping",
+      "money"
+    ],
+    "jyutping": "hou2 peng4"
+  },
+  {
+    "id": 300,
+    "cantonese": "啱用",
+    "english": "Fits / Suitable",
+    "tags": [
+      "daily",
+      "shopping"
+    ],
+    "jyutping": "ngaam1 jung6"
+  },
+  {
+    "id": 301,
+    "cantonese": "唔啱用",
+    "english": "Doesn’t fit / Not suitable",
+    "tags": [
+      "daily",
+      "shopping"
+    ],
+    "jyutping": "m4 ngaam1 jung6"
+  },
+  {
+    "id": 302,
+    "cantonese": "太大",
+    "english": "Too big",
+    "tags": [
+      "shopping",
+      "daily"
+    ],
+    "jyutping": "taai3 daai6"
+  },
+  {
+    "id": 303,
+    "cantonese": "太細",
+    "english": "Too small",
+    "tags": [
+      "shopping",
+      "daily"
+    ],
+    "jyutping": "taai3 sai3"
+  },
+  {
+    "id": 304,
+    "cantonese": "啱碼",
+    "english": "Right size",
+    "tags": [
+      "shopping"
+    ],
+    "jyutping": "ngaam1 maa5"
+  },
+  {
+    "id": 305,
+    "cantonese": "試身室喺邊？",
+    "english": "Where’s the fitting room?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "si3 san1 sat1 hai2 bin1"
+  },
+  {
+    "id": 306,
+    "cantonese": "可以換嗎？",
+    "english": "Can I exchange it?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "ho2 ji5 wun6 maa3"
+  },
+  {
+    "id": 307,
+    "cantonese": "保留收據",
+    "english": "Keep the receipt",
+    "tags": [
+      "shopping",
+      "money"
+    ],
+    "jyutping": "bou2 lau4 sau1 geoi3"
+  },
+  {
+    "id": 308,
+    "cantonese": "包送貨嗎？",
+    "english": "Is delivery included?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "baau1 sung3 fo3 maa3"
+  },
+  {
+    "id": 309,
+    "cantonese": "有冇現貨？",
+    "english": "Is it in stock?",
+    "tags": [
+      "shopping",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 jin6 fo3"
+  },
+  {
+    "id": 310,
+    "cantonese": "幫我包起",
+    "english": "Please wrap it up",
+    "tags": [
+      "shopping",
+      "polite"
+    ],
+    "jyutping": "bong1 ngo5 baau1 hei2"
+  },
+  {
+    "id": 311,
+    "cantonese": "我返屋企",
+    "english": "I’m going home",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "ngo5 faan1 uk1 kei2"
+  },
+  {
+    "id": 312,
+    "cantonese": "我出門口",
+    "english": "I’m heading out",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 ceot1 mun4 hau2"
+  },
+  {
+    "id": 313,
+    "cantonese": "我返嚟啦",
+    "english": "I’m back",
+    "tags": [
+      "daily",
+      "home"
+    ],
+    "jyutping": "ngo5 faan1 lei4 laa1"
+  },
+  {
+    "id": 314,
+    "cantonese": "我走先啦",
+    "english": "I’ll go first",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 zau2 sin1 laa1"
+  },
+  {
+    "id": 315,
+    "cantonese": "行得啦",
+    "english": "Let’s go / We can go",
+    "tags": [
+      "daily",
+      "travel"
+    ],
+    "jyutping": "haang4 dak1 laa1"
+  },
+  {
+    "id": 316,
+    "cantonese": "等我一陣",
+    "english": "Wait for me a moment",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "dang2 ngo5 jat1 zan6"
+  },
+  {
+    "id": 317,
+    "cantonese": "我遲啲再覆你",
+    "english": "I’ll get back to you later",
+    "tags": [
+      "phone",
+      "daily"
+    ],
+    "jyutping": "ngo5 ci4 di1 zoi3 fuk1 nei5"
+  },
+  {
+    "id": 318,
+    "cantonese": "打俾你",
+    "english": "I’ll call you",
+    "tags": [
+      "phone",
+      "daily"
+    ],
+    "jyutping": "daa2 bei2 nei5"
+  },
+  {
+    "id": 319,
+    "cantonese": "覆我訊息",
+    "english": "Reply to my message",
+    "tags": [
+      "phone",
+      "tech"
+    ],
+    "jyutping": "fuk1 ngo5 seon3 sik1"
+  },
+  {
+    "id": 320,
+    "cantonese": "加我WhatsApp",
+    "english": "Add me on WhatsApp",
+    "tags": [
+      "phone",
+      "tech"
+    ],
+    "jyutping": "gaa1 ngo5 WhatsApp"
+  },
+  {
+    "id": 321,
+    "cantonese": "影低資料",
+    "english": "Take a photo of the info",
+    "tags": [
+      "tech",
+      "daily"
+    ],
+    "jyutping": "jing2 dai1 zi1 liu6"
+  },
+  {
+    "id": 322,
+    "cantonese": "發電郵",
+    "english": "Send an email",
+    "tags": [
+      "tech",
+      "work"
+    ],
+    "jyutping": "faat3 din6 jau4"
+  },
+  {
+    "id": 323,
+    "cantonese": "開會Zoom",
+    "english": "Join a Zoom meeting",
+    "tags": [
+      "work",
+      "tech"
+    ],
+    "jyutping": "hoi1 wui2 Zoom"
+  },
+  {
+    "id": 324,
+    "cantonese": "上堂",
+    "english": "Attend class",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "soeng5 tong4"
+  },
+  {
+    "id": 325,
+    "cantonese": "落堂",
+    "english": "Finish class",
+    "tags": [
+      "study"
+    ],
+    "jyutping": "lok6 tong4"
+  },
+  {
+    "id": 326,
+    "cantonese": "交代清楚",
+    "english": "Explain clearly",
+    "tags": [
+      "work",
+      "study"
+    ],
+    "jyutping": "gaau1 doi6 cing1 co2"
+  },
+  {
+    "id": 327,
+    "cantonese": "安排時間",
+    "english": "Arrange a time",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "jyutping": "on1 paai4 si4 gaan3"
+  },
+  {
+    "id": 328,
+    "cantonese": "約個時間",
+    "english": "Make an appointment",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "jyutping": "joek3 go3 si4 gaan3"
+  },
+  {
+    "id": 329,
+    "cantonese": "出份報告",
+    "english": "Issue a report",
+    "tags": [
+      "work"
+    ],
+    "jyutping": "ceot1 fan6 bou3 gou3"
+  },
+  {
+    "id": 330,
+    "cantonese": "準備資料",
+    "english": "Prepare materials",
+    "tags": [
+      "work",
+      "study"
+    ],
+    "jyutping": "zeon2 bei6 zi1 liu6"
+  },
+  {
+    "id": 331,
+    "cantonese": "爸爸",
+    "english": "Dad",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "baa4 baa1"
+  },
+  {
+    "id": 332,
+    "cantonese": "媽媽",
+    "english": "Mom",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "maa4 maa1"
+  },
+  {
+    "id": 333,
+    "cantonese": "哥哥",
+    "english": "Older brother",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "go4 go1"
+  },
+  {
+    "id": 334,
+    "cantonese": "細佬",
+    "english": "Younger brother",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "sai3 lou2"
+  },
+  {
+    "id": 335,
+    "cantonese": "家姐",
+    "english": "Older sister",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "gaa1 ze1"
+  },
+  {
+    "id": 336,
+    "cantonese": "細妹",
+    "english": "Younger sister",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "sai3 mui2"
+  },
+  {
+    "id": 337,
+    "cantonese": "爺爺",
+    "english": "Grandpa (paternal)",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "je4 je4"
+  },
+  {
+    "id": 338,
+    "cantonese": "嫲嫲",
+    "english": "Grandma (paternal)",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "maa4 maa4"
+  },
+  {
+    "id": 339,
+    "cantonese": "公公",
+    "english": "Grandpa (maternal)",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "gung1 gung1"
+  },
+  {
+    "id": 340,
+    "cantonese": "婆婆",
+    "english": "Grandma (maternal)",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "po4 po4"
+  },
+  {
+    "id": 341,
+    "cantonese": "我屋企人",
+    "english": "My family",
+    "tags": [
+      "family",
+      "home"
+    ],
+    "jyutping": "ngo5 uk1 kei2 jan4"
+  },
+  {
+    "id": 342,
+    "cantonese": "朋友",
+    "english": "Friend",
+    "tags": [
+      "relationship"
+    ],
+    "jyutping": "pang4 jau5"
+  },
+  {
+    "id": 343,
+    "cantonese": "同朋友食飯",
+    "english": "Eat with friends",
+    "tags": [
+      "relationship",
+      "food"
+    ],
+    "jyutping": "tung4 pang4 jau5 sik6 faan6"
+  },
+  {
+    "id": 344,
+    "cantonese": "拍拖",
+    "english": "Dating",
+    "tags": [
+      "relationship"
+    ],
+    "jyutping": "paak3 to1"
+  },
+  {
+    "id": 345,
+    "cantonese": "結婚",
+    "english": "Get married",
+    "tags": [
+      "relationship"
+    ],
+    "jyutping": "git3 fan1"
+  },
+  {
+    "id": 346,
+    "cantonese": "生仔",
+    "english": "Have a child",
+    "tags": [
+      "family"
+    ],
+    "jyutping": "saang1 zai2"
+  },
+  {
+    "id": 347,
+    "cantonese": "照顧",
+    "english": "Take care of (someone)",
+    "tags": [
+      "family",
+      "daily"
+    ],
+    "jyutping": "ziu3 gu3"
+  },
+  {
+    "id": 348,
+    "cantonese": "一齊去",
+    "english": "Go together",
+    "tags": [
+      "relationship",
+      "daily"
+    ],
+    "jyutping": "jat1 cai4 heoi3"
+  },
+  {
+    "id": 349,
+    "cantonese": "約出嚟",
+    "english": "Ask out / Meet up",
+    "tags": [
+      "relationship",
+      "daily"
+    ],
+    "jyutping": "joek3 ceot1 lei4"
+  },
+  {
+    "id": 350,
+    "cantonese": "陪我",
+    "english": "Keep me company",
+    "tags": [
+      "relationship"
+    ],
+    "jyutping": "pui4 ngo5"
+  },
+  {
+    "id": 351,
+    "cantonese": "影相打卡",
+    "english": "Take pics for social",
+    "tags": [
+      "tech",
+      "daily"
+    ],
+    "jyutping": "jing2 soeng2 daa2 kaa1"
+  },
+  {
+    "id": 352,
+    "cantonese": "打機",
+    "english": "Play video games",
+    "tags": [
+      "hobby"
+    ],
+    "jyutping": "daa2 gei1"
+  },
+  {
+    "id": 353,
+    "cantonese": "睇戲",
+    "english": "Watch a movie",
+    "tags": [
+      "hobby"
+    ],
+    "jyutping": "tai2 hei3"
+  },
+  {
+    "id": 354,
+    "cantonese": "睇書",
+    "english": "Read books",
+    "tags": [
+      "hobby",
+      "study"
+    ],
+    "jyutping": "tai2 syu1"
+  },
+  {
+    "id": 355,
+    "cantonese": "聽歌",
+    "english": "Listen to music",
+    "tags": [
+      "hobby"
+    ],
+    "jyutping": "teng1 go1"
+  },
+  {
+    "id": 356,
+    "cantonese": "跑步",
+    "english": "Go running",
+    "tags": [
+      "hobby",
+      "health"
+    ],
+    "jyutping": "paau2 bou6"
+  },
+  {
+    "id": 357,
+    "cantonese": "打羽毛球",
+    "english": "Play badminton",
+    "tags": [
+      "hobby",
+      "health"
+    ],
+    "jyutping": "daa2 jyu5 mou4 kau4"
+  },
+  {
+    "id": 358,
+    "cantonese": "游水",
+    "english": "Go swimming",
+    "tags": [
+      "hobby",
+      "health"
+    ],
+    "jyutping": "jau4 seoi2"
+  },
+  {
+    "id": 359,
+    "cantonese": "行山",
+    "english": "Go hiking",
+    "tags": [
+      "hobby",
+      "health"
+    ],
+    "jyutping": "haang4 saan1"
+  },
+  {
+    "id": 360,
+    "cantonese": "做瑜伽",
+    "english": "Do yoga",
+    "tags": [
+      "hobby",
+      "health"
+    ],
+    "jyutping": "zou6 jyu4 gaa1"
+  },
+  {
+    "id": 361,
+    "cantonese": "煮飯",
+    "english": "Cook",
+    "tags": [
+      "home",
+      "food"
+    ],
+    "jyutping": "zyu2 faan6"
+  },
+  {
+    "id": 362,
+    "cantonese": "洗碗",
+    "english": "Wash dishes",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "sai2 wun2"
+  },
+  {
+    "id": 363,
+    "cantonese": "掃地",
+    "english": "Sweep the floor",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "sou3 dei6"
+  },
+  {
+    "id": 364,
+    "cantonese": "抹塵",
+    "english": "Dust / Wipe",
+    "tags": [
+      "home"
+    ],
+    "jyutping": "maat3 can4"
+  },
+  {
+    "id": 365,
+    "cantonese": "買餸",
+    "english": "Buy groceries",
+    "tags": [
+      "home",
+      "shopping"
+    ],
+    "jyutping": "maai5 sung3"
+  },
+  {
+    "id": 366,
+    "cantonese": "落街",
+    "english": "Go downstairs (go out)",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "lok6 gaai1"
+  },
+  {
+    "id": 367,
+    "cantonese": "返上嚟",
+    "english": "Come back up",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "faan1 soeng5 lei4"
+  },
+  {
+    "id": 368,
+    "cantonese": "沖涼",
+    "english": "Take a shower",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "cung1 loeng4"
+  },
+  {
+    "id": 369,
+    "cantonese": "瞓覺",
+    "english": "Sleep",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "fan3 gaau3"
+  },
+  {
+    "id": 370,
+    "cantonese": "起身",
+    "english": "Get up",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "hei2 san1"
+  },
+  {
+    "id": 371,
+    "cantonese": "刷牙",
+    "english": "Brush teeth",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "caat3 ngaa4"
+  },
+  {
+    "id": 372,
+    "cantonese": "洗面",
+    "english": "Wash face",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "sai2 min6"
+  },
+  {
+    "id": 373,
+    "cantonese": "換衫",
+    "english": "Change clothes",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "wun6 saam1"
+  },
+  {
+    "id": 374,
+    "cantonese": "著衫",
+    "english": "Put on clothes",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "zoek3 saam1"
+  },
+  {
+    "id": 375,
+    "cantonese": "脫衫",
+    "english": "Take off clothes",
+    "tags": [
+      "home",
+      "daily"
+    ],
+    "jyutping": "tyut3 saam1"
+  },
+  {
+    "id": 376,
+    "cantonese": "收拾行李",
+    "english": "Pack luggage",
+    "tags": [
+      "travel",
+      "daily"
+    ],
+    "jyutping": "sau1 sap6 hang4 lei5"
+  },
+  {
+    "id": 377,
+    "cantonese": "過關",
+    "english": "Pass through customs",
+    "tags": [
+      "travel"
+    ],
+    "jyutping": "gwo3 gwaan1"
+  },
+  {
+    "id": 378,
+    "cantonese": "登機口喺邊？",
+    "english": "Where is the gate?",
+    "tags": [
+      "travel",
+      "transport",
+      "question"
+    ],
+    "jyutping": "dang1 gei1 hau2 hai2 bin1"
+  },
+  {
+    "id": 379,
+    "cantonese": "幾點登機？",
+    "english": "What time is boarding?",
+    "tags": [
+      "travel",
+      "time",
+      "question"
+    ],
+    "jyutping": "gei2 dim2 dang1 gei1"
+  },
+  {
+    "id": 380,
+    "cantonese": "行李超重",
+    "english": "Baggage overweight",
+    "tags": [
+      "travel"
+    ],
+    "jyutping": "hang4 lei5 ciu1 cung5"
+  },
+  {
+    "id": 381,
+    "cantonese": "酒店喺邊？",
+    "english": "Where is the hotel?",
+    "tags": [
+      "travel",
+      "location",
+      "question"
+    ],
+    "jyutping": "zau2 dim3 hai2 bin1"
+  },
+  {
+    "id": 382,
+    "cantonese": "有冇訂房？",
+    "english": "Do you have a reservation?",
+    "tags": [
+      "travel",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 deng6 fong4"
+  },
+  {
+    "id": 383,
+    "cantonese": "辦理入住",
+    "english": "Check in",
+    "tags": [
+      "travel"
+    ],
+    "jyutping": "baan6 lei5 jap6 zyu6"
+  },
+  {
+    "id": 384,
+    "cantonese": "幾點退房？",
+    "english": "What time is checkout?",
+    "tags": [
+      "travel",
+      "time",
+      "question"
+    ],
+    "jyutping": "gei2 dim2 teoi3 fong4"
+  },
+  {
+    "id": 385,
+    "cantonese": "可以寄存行李嗎？",
+    "english": "Can I store my luggage?",
+    "tags": [
+      "travel",
+      "polite",
+      "question"
+    ],
+    "jyutping": "ho2 ji5 gei3 cyun4 hang4 lei5 maa3"
+  },
+  {
+    "id": 386,
+    "cantonese": "幫我叫醒，唔該",
+    "english": "Wake-up call, please",
+    "tags": [
+      "travel",
+      "polite"
+    ],
+    "jyutping": "bong1 ngo5 giu3 seng2, m4 goi1"
+  },
+  {
+    "id": 387,
+    "cantonese": "有冇早餐？",
+    "english": "Is breakfast included?",
+    "tags": [
+      "travel",
+      "question",
+      "food"
+    ],
+    "jyutping": "jau5 mou5 zou2 caan1"
+  },
+  {
+    "id": 388,
+    "cantonese": "要兩張房卡",
+    "english": "Need two key cards",
+    "tags": [
+      "travel"
+    ],
+    "jyutping": "jiu3 loeng5 zoeng1 fong4 kaa1"
+  },
+  {
+    "id": 389,
+    "cantonese": "Wi‑Fi密碼係乜？",
+    "english": "What’s the Wi‑Fi password?",
+    "tags": [
+      "travel",
+      "tech",
+      "question"
+    ],
+    "jyutping": "Wi-Fi mat6 maa5 hai6 mat1"
+  },
+  {
+    "id": 390,
+    "cantonese": "冷氣太凍",
+    "english": "The AC is too cold",
+    "tags": [
+      "travel",
+      "home"
+    ],
+    "jyutping": "laang5 hei3 taai3 dung3"
+  },
+  {
+    "id": 391,
+    "cantonese": "救命！",
+    "english": "Help!",
+    "tags": [
+      "emergency"
+    ],
+    "jyutping": "gau3 meng6"
+  },
+  {
+    "id": 392,
+    "cantonese": "報警",
+    "english": "Call the police",
+    "tags": [
+      "emergency"
+    ],
+    "jyutping": "bou3 ging2"
+  },
+  {
+    "id": 393,
+    "cantonese": "叫救護車",
+    "english": "Call an ambulance",
+    "tags": [
+      "emergency",
+      "health"
+    ],
+    "jyutping": "giu3 gau3 wu6 ce1"
+  },
+  {
+    "id": 394,
+    "cantonese": "有冇人受傷？",
+    "english": "Is anyone hurt?",
+    "tags": [
+      "emergency",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 jan4 sau6 soeng1"
+  },
+  {
+    "id": 395,
+    "cantonese": "我唔見咗（物品）",
+    "english": "I lost (an item)",
+    "tags": [
+      "emergency",
+      "travel"
+    ],
+    "jyutping": "ngo5 m4 gin3 zo2 (mat6 ban2)"
+  },
+  {
+    "id": 396,
+    "cantonese": "小心扒手",
+    "english": "Beware of pickpockets",
+    "tags": [
+      "emergency",
+      "travel"
+    ],
+    "jyutping": "siu2 sam1 paa4 sau2"
+  },
+  {
+    "id": 397,
+    "cantonese": "火警鐘響",
+    "english": "Fire alarm is ringing",
+    "tags": [
+      "emergency"
+    ],
+    "jyutping": "fo2 ging2 zung1 hoeng2"
+  },
+  {
+    "id": 398,
+    "cantonese": "出口喺邊？",
+    "english": "Where is the exit?",
+    "tags": [
+      "emergency",
+      "location",
+      "question"
+    ],
+    "jyutping": "ceot1 hau2 hai2 bin1"
+  },
+  {
+    "id": 399,
+    "cantonese": "唔舒服，幫幫手",
+    "english": "I feel unwell, please help",
+    "tags": [
+      "emergency",
+      "health",
+      "polite"
+    ],
+    "jyutping": "m4 syu1 fuk6, bong1 bong1 sau2"
+  },
+  {
+    "id": 400,
+    "cantonese": "搵唔到路",
+    "english": "I’m lost",
+    "tags": [
+      "travel",
+      "emergency"
+    ],
+    "jyutping": "wan2 m4 dou3 lou6"
+  },
+  {
+    "id": 401,
+    "cantonese": "影印",
+    "english": "Photocopy",
+    "tags": [
+      "work",
+      "study"
+    ],
+    "jyutping": "jing2 jan3"
+  },
+  {
+    "id": 402,
+    "cantonese": "打印",
+    "english": "Print",
+    "tags": [
+      "work",
+      "study"
+    ],
+    "jyutping": "daa2 jan3"
+  },
+  {
+    "id": 403,
+    "cantonese": "掃描",
+    "english": "Scan",
+    "tags": [
+      "work",
+      "tech"
+    ],
+    "jyutping": "sou3 miu4"
+  },
+  {
+    "id": 404,
+    "cantonese": "上傳檔案",
+    "english": "Upload file",
+    "tags": [
+      "work",
+      "tech"
+    ],
+    "jyutping": "soeng5 cyun4 on3 daam6"
+  },
+  {
+    "id": 405,
+    "cantonese": "下載檔案",
+    "english": "Download file",
+    "tags": [
+      "work",
+      "tech"
+    ],
+    "jyutping": "haa6 zoi3 on3 daam6"
+  },
+  {
+    "id": 406,
+    "cantonese": "更新",
+    "english": "Update",
+    "tags": [
+      "tech",
+      "work"
+    ],
+    "jyutping": "gang1 san1"
+  },
+  {
+    "id": 407,
+    "cantonese": "重啟",
+    "english": "Restart",
+    "tags": [
+      "tech"
+    ],
+    "jyutping": "cung4 kai2"
+  },
+  {
+    "id": 408,
+    "cantonese": "死機",
+    "english": "Crash (device)",
+    "tags": [
+      "tech"
+    ],
+    "jyutping": "sei2 gei1"
+  },
+  {
+    "id": 409,
+    "cantonese": "上唔到",
+    "english": "Can’t access",
+    "tags": [
+      "tech"
+    ],
+    "jyutping": "soeng6 m4 dou3"
+  },
+  {
+    "id": 410,
+    "cantonese": "有冇備份？",
+    "english": "Is there a backup?",
+    "tags": [
+      "tech",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 bei6 fan6"
+  },
+  {
+    "id": 411,
+    "cantonese": "我鍾意聽歌",
+    "english": "I like listening to music",
+    "tags": [
+      "hobby"
+    ],
+    "jyutping": "ngo5 zung1 ji3 teng1 go1"
+  },
+  {
+    "id": 412,
+    "cantonese": "你有冇興趣？",
+    "english": "Are you interested?",
+    "tags": [
+      "smalltalk",
+      "question"
+    ],
+    "jyutping": "nei5 jau5 mou5 hing3 ceoi3"
+  },
+  {
+    "id": 413,
+    "cantonese": "呢個好正",
+    "english": "This is awesome",
+    "tags": [
+      "daily",
+      "emotion"
+    ],
+    "jyutping": "ne1 go3 hou2 zeng3"
+  },
+  {
+    "id": 414,
+    "cantonese": "好搞笑",
+    "english": "So funny",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "hou2 gaau2 siu3"
+  },
+  {
+    "id": 415,
+    "cantonese": "好靚",
+    "english": "Very beautiful",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "hou2 leng3"
+  },
+  {
+    "id": 416,
+    "cantonese": "好香",
+    "english": "Smells good",
+    "tags": [
+      "food",
+      "daily"
+    ],
+    "jyutping": "hou2 hoeng1"
+  },
+  {
+    "id": 417,
+    "cantonese": "好嘈",
+    "english": "Too noisy",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "hou2 cou4"
+  },
+  {
+    "id": 418,
+    "cantonese": "太慢",
+    "english": "Too slow",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "taai3 maan6"
+  },
+  {
+    "id": 419,
+    "cantonese": "快好多",
+    "english": "Much faster",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "faai3 hou2 do1"
+  },
+  {
+    "id": 420,
+    "cantonese": "好清楚",
+    "english": "Very clear",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "hou2 cing1 co2"
+  },
+  {
+    "id": 421,
+    "cantonese": "一個",
+    "english": "One (a piece)",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "jat1 go3"
+  },
+  {
+    "id": 422,
+    "cantonese": "兩個",
+    "english": "Two (a pair)",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "loeng5 go3"
+  },
+  {
+    "id": 423,
+    "cantonese": "三個",
+    "english": "Three",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "saam1 go3"
+  },
+  {
+    "id": 424,
+    "cantonese": "四個",
+    "english": "Four",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "sei3 go3"
+  },
+  {
+    "id": 425,
+    "cantonese": "五個",
+    "english": "Five",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "ng5 go3"
+  },
+  {
+    "id": 426,
+    "cantonese": "六個",
+    "english": "Six",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "luk6 go3"
+  },
+  {
+    "id": 427,
+    "cantonese": "七個",
+    "english": "Seven",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "cat1 go3"
+  },
+  {
+    "id": 428,
+    "cantonese": "八個",
+    "english": "Eight",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "baat3 go3"
+  },
+  {
+    "id": 429,
+    "cantonese": "九個",
+    "english": "Nine",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "gau2 go3"
+  },
+  {
+    "id": 430,
+    "cantonese": "十個",
+    "english": "Ten",
+    "tags": [
+      "number",
+      "shopping"
+    ],
+    "jyutping": "sap6 go3"
+  },
+  {
+    "id": 431,
+    "cantonese": "幾多個？",
+    "english": "How many pieces?",
+    "tags": [
+      "number",
+      "question",
+      "shopping"
+    ],
+    "jyutping": "gei2 do1 go3"
+  },
+  {
+    "id": 432,
+    "cantonese": "一半",
+    "english": "Half",
+    "tags": [
+      "number",
+      "daily"
+    ],
+    "jyutping": "jat1 bun3"
+  },
+  {
+    "id": 433,
+    "cantonese": "全部",
+    "english": "All",
+    "tags": [
+      "number",
+      "daily"
+    ],
+    "jyutping": "cyun4 bou6"
+  },
+  {
+    "id": 434,
+    "cantonese": "啲",
+    "english": "Some",
+    "tags": [
+      "number",
+      "daily"
+    ],
+    "jyutping": "di1"
+  },
+  {
+    "id": 435,
+    "cantonese": "多啲",
+    "english": "More",
+    "tags": [
+      "number",
+      "daily"
+    ],
+    "jyutping": "do1 di1"
+  },
+  {
+    "id": 436,
+    "cantonese": "少啲",
+    "english": "Less",
+    "tags": [
+      "number",
+      "daily"
+    ],
+    "jyutping": "siu2 di1"
+  },
+  {
+    "id": 437,
+    "cantonese": "太多",
+    "english": "Too much/many",
+    "tags": [
+      "number",
+      "daily"
+    ],
+    "jyutping": "taai3 do1"
+  },
+  {
+    "id": 438,
+    "cantonese": "唔夠",
+    "english": "Not enough",
+    "tags": [
+      "number",
+      "daily"
+    ],
+    "jyutping": "m4 gau3"
+  },
+  {
+    "id": 439,
+    "cantonese": "差少少",
+    "english": "Almost there / a bit short",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "caa1 siu2 siu2"
+  },
+  {
+    "id": 440,
+    "cantonese": "啱啱好",
+    "english": "Just right",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngaam1 ngaam1 hou2"
+  },
+  {
+    "id": 441,
+    "cantonese": "我而家有時間",
+    "english": "I have time now",
+    "tags": [
+      "time",
+      "daily"
+    ],
+    "jyutping": "ngo5 ji4 gaa1 jau5 si4 gaan3"
+  },
+  {
+    "id": 442,
+    "cantonese": "我冇時間",
+    "english": "I don’t have time",
+    "tags": [
+      "time",
+      "daily"
+    ],
+    "jyutping": "ngo5 mou5 si4 gaan3"
+  },
+  {
+    "id": 443,
+    "cantonese": "遲啲再傾",
+    "english": "Talk later",
+    "tags": [
+      "daily",
+      "smalltalk"
+    ],
+    "jyutping": "ci4 di1 zoi3 king1"
+  },
+  {
+    "id": 444,
+    "cantonese": "早啲休息",
+    "english": "Rest early",
+    "tags": [
+      "health",
+      "daily"
+    ],
+    "jyutping": "zou2 di1 jau1 sik1"
+  },
+  {
+    "id": 445,
+    "cantonese": "講笑啫",
+    "english": "Just kidding",
+    "tags": [
+      "smalltalk",
+      "emotion"
+    ],
+    "jyutping": "gong2 siu3 ze1"
+  },
+  {
+    "id": 446,
+    "cantonese": "唔好咁認真",
+    "english": "Don’t be so serious",
+    "tags": [
+      "smalltalk",
+      "emotion"
+    ],
+    "jyutping": "m4 hou2 gam3 jing6 zan1"
+  },
+  {
+    "id": 447,
+    "cantonese": "冷靜啲",
+    "english": "Calm down",
+    "tags": [
+      "emotion"
+    ],
+    "jyutping": "laang5 zing6 di1"
+  },
+  {
+    "id": 448,
+    "cantonese": "加油啊你",
+    "english": "You can do it!",
+    "tags": [
+      "emotion",
+      "study",
+      "work"
+    ],
+    "jyutping": "gaa1 jau4 aa3 nei5"
+  },
+  {
+    "id": 449,
+    "cantonese": "辛苦晒",
+    "english": "Thanks for your hard work",
+    "tags": [
+      "polite",
+      "work"
+    ],
+    "jyutping": "san1 fu2 saai3"
+  },
+  {
+    "id": 450,
+    "cantonese": "慢慢嚟",
+    "english": "Take your time",
+    "tags": [
+      "daily",
+      "polite"
+    ],
+    "jyutping": "maan6 maan6 lei4"
+  },
+  {
+    "id": 451,
+    "cantonese": "借問一下",
+    "english": "May I ask briefly",
+    "tags": [
+      "polite",
+      "question"
+    ],
+    "jyutping": "ze3 man6 jat1 haa6"
+  },
+  {
+    "id": 452,
+    "cantonese": "我想預約",
+    "english": "I’d like to make an appointment",
+    "tags": [
+      "work",
+      "daily"
+    ],
+    "jyutping": "ngo5 soeng2 jyu6 joek3"
+  },
+  {
+    "id": 453,
+    "cantonese": "取消預約",
+    "english": "Cancel the appointment",
+    "tags": [
+      "work",
+      "daily"
+    ],
+    "jyutping": "ceoi2 siu1 jyu6 joek3"
+  },
+  {
+    "id": 454,
+    "cantonese": "改期",
+    "english": "Reschedule",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "jyutping": "goi2 kei4"
+  },
+  {
+    "id": 455,
+    "cantonese": "準備好未？",
+    "english": "Are you ready?",
+    "tags": [
+      "daily",
+      "question"
+    ],
+    "jyutping": "zeon2 bei6 hou2 mei6"
+  },
+  {
+    "id": 456,
+    "cantonese": "我準備好啦",
+    "english": "I am ready",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "ngo5 zeon2 bei6 hou2 laa1"
+  },
+  {
+    "id": 457,
+    "cantonese": "未準備好",
+    "english": "Not ready yet",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "mei6 zeon2 bei6 hou2"
+  },
+  {
+    "id": 458,
+    "cantonese": "差唔多準備好",
+    "english": "Almost ready",
+    "tags": [
+      "daily"
+    ],
+    "jyutping": "caa1 m4 do1 zeon2 bei6 hou2"
+  },
+  {
+    "id": 459,
+    "cantonese": "有啲急",
+    "english": "It’s a bit urgent",
+    "tags": [
+      "work",
+      "daily"
+    ],
+    "jyutping": "jau5 di1 gap1"
+  },
+  {
+    "id": 460,
+    "cantonese": "唔急",
+    "english": "No rush",
+    "tags": [
+      "work",
+      "daily"
+    ],
+    "jyutping": "m4 gap1"
+  },
+  {
+    "id": 461,
+    "cantonese": "借用洗手間，唔該",
+    "english": "May I use the restroom, please",
+    "tags": [
+      "polite",
+      "location"
+    ],
+    "jyutping": "ze3 jung6 sai2 sau2 gaan1, m4 goi1"
+  },
+  {
+    "id": 462,
+    "cantonese": "呢度有位嗎？",
+    "english": "Is there a seat here?",
+    "tags": [
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "ne1 dou6 jau5 wai2 maa3"
+  },
+  {
+    "id": 463,
+    "cantonese": "幾位？",
+    "english": "How many people?",
+    "tags": [
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "gei2 wai2"
+  },
+  {
+    "id": 464,
+    "cantonese": "兩位",
+    "english": "Two people",
+    "tags": [
+      "restaurant"
+    ],
+    "jyutping": "loeng5 wai2"
+  },
+  {
+    "id": 465,
+    "cantonese": "四位",
+    "english": "Four people",
+    "tags": [
+      "restaurant"
+    ],
+    "jyutping": "sei3 wai2"
+  },
+  {
+    "id": 466,
+    "cantonese": "等位",
+    "english": "Wait for a table",
+    "tags": [
+      "restaurant"
+    ],
+    "jyutping": "dang2 wai2"
+  },
+  {
+    "id": 467,
+    "cantonese": "內用",
+    "english": "Dine in",
+    "tags": [
+      "restaurant"
+    ],
+    "jyutping": "noi6 jung6"
+  },
+  {
+    "id": 468,
+    "cantonese": "外賣",
+    "english": "Takeaway",
+    "tags": [
+      "restaurant"
+    ],
+    "jyutping": "ngoi6 maai6"
+  },
+  {
+    "id": 469,
+    "cantonese": "招牌菜係乜？",
+    "english": "What is the signature dish?",
+    "tags": [
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "ziu1 paai4 coi3 hai6 mat1"
+  },
+  {
+    "id": 470,
+    "cantonese": "唔該加水",
+    "english": "Water refill, please",
+    "tags": [
+      "restaurant",
+      "polite"
+    ],
+    "jyutping": "m4 goi1 gaa1 seoi2"
+  },
+  {
+    "id": 471,
+    "cantonese": "有冇辣？",
+    "english": "Is it spicy?",
+    "tags": [
+      "restaurant",
+      "question"
+    ],
+    "jyutping": "jau5 mou5 laat6"
+  },
+  {
+    "id": 472,
+    "cantonese": "少少辣",
+    "english": "A little spicy",
+    "tags": [
+      "restaurant",
+      "food"
+    ],
+    "jyutping": "siu2 siu2 laat6"
+  },
+  {
+    "id": 473,
+    "cantonese": "好辣",
+    "english": "Very spicy",
+    "tags": [
+      "restaurant",
+      "food"
+    ],
+    "jyutping": "hou2 laat6"
+  },
+  {
+    "id": 474,
+    "cantonese": "凍飲",
+    "english": "Cold drink",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "dung3 jam2"
+  },
+  {
+    "id": 475,
+    "cantonese": "熱飲",
+    "english": "Hot drink",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "jit6 jam2"
+  },
+  {
+    "id": 476,
+    "cantonese": "凍檸茶",
+    "english": "Iced lemon tea",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "dung3 ning4 caa4"
+  },
+  {
+    "id": 477,
+    "cantonese": "奶茶",
+    "english": "Milk tea",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "naai5 caa4"
+  },
+  {
+    "id": 478,
+    "cantonese": "鴛鴦",
+    "english": "Yuenyeung (tea+coffee)",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "jyun1 joeng1"
+  },
+  {
+    "id": 479,
+    "cantonese": "菠蘿油",
+    "english": "Pineapple bun (with butter)",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "bo1 lo4 jau4"
+  },
+  {
+    "id": 480,
+    "cantonese": "西多士",
+    "english": "Hong Kong-style French toast",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "sai1 do1 si6"
+  },
+  {
+    "id": 481,
+    "cantonese": "魚蛋粉",
+    "english": "Fish ball noodles",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "jyu4 daan2 fan2"
+  },
+  {
+    "id": 482,
+    "cantonese": "雲吞麵",
+    "english": "Wonton noodles",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "wan4 tan1 min6"
+  },
+  {
+    "id": 483,
+    "cantonese": "燒味飯",
+    "english": "Roast meat rice",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "siu1 mei6 faan6"
+  },
+  {
+    "id": 484,
+    "cantonese": "叉燒飯",
+    "english": "Char siu rice",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "caa1 siu1 faan6"
+  },
+  {
+    "id": 485,
+    "cantonese": "點心好好食",
+    "english": "Dim sum is delicious",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "dim2 sam1 hou2 hou2 sik6"
+  },
+  {
+    "id": 486,
+    "cantonese": "撈麵",
+    "english": "Lo mein (mixed noodles)",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "lou1 min6"
+  },
+  {
+    "id": 487,
+    "cantonese": "白飯",
+    "english": "Plain rice",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "baak6 faan6"
+  },
+  {
+    "id": 488,
+    "cantonese": "加辣",
+    "english": "Add spice",
+    "tags": [
+      "food",
+      "restaurant"
+    ],
+    "jyutping": "gaa1 laat6"
+  },
+  {
+    "id": 489,
+    "cantonese": "加糖",
+    "english": "Add sugar",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "gaa1 tong4"
+  },
+  {
+    "id": 490,
+    "cantonese": "唔要冰",
+    "english": "No ice",
+    "tags": [
+      "drink",
+      "restaurant"
+    ],
+    "jyutping": "m4 jiu3 bing1"
+  },
+  {
+    "id": 491,
+    "cantonese": "請坐",
+    "english": "Please sit",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "cing2 co5"
+  },
+  {
+    "id": 492,
+    "cantonese": "請起立",
+    "english": "Please stand up",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "cing2 hei2 lap6"
+  },
+  {
+    "id": 493,
+    "cantonese": "請慢用",
+    "english": "Please enjoy (your meal)",
+    "tags": [
+      "polite",
+      "restaurant"
+    ],
+    "jyutping": "cing2 maan6 jung6"
+  },
+  {
+    "id": 494,
+    "cantonese": "請收下",
+    "english": "Please accept this",
+    "tags": [
+      "polite",
+      "daily"
+    ],
+    "jyutping": "cing2 sau1 haa6"
+  },
+  {
+    "id": 495,
+    "cantonese": "唔該晒你",
+    "english": "Thank you so much",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "m4 goi1 saai3 nei5"
+  },
+  {
+    "id": 496,
+    "cantonese": "真係唔好意思",
+    "english": "I’m really sorry",
+    "tags": [
+      "polite",
+      "emotion"
+    ],
+    "jyutping": "zan1 hai6 m4 hou2 ji3 si1"
+  },
+  {
+    "id": 497,
+    "cantonese": "拜託你",
+    "english": "I beg you / Please",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "baai3 tok3 nei5"
+  },
+  {
+    "id": 498,
+    "cantonese": "麻煩晒",
+    "english": "Much obliged / Thanks a lot",
+    "tags": [
+      "polite"
+    ],
+    "jyutping": "maa4 faan4 saai3"
+  },
+  {
+    "id": 499,
+    "cantonese": "唔使客氣啦",
+    "english": "No need to be so polite",
+    "tags": [
+      "polite",
+      "smalltalk"
+    ],
+    "jyutping": "m4 sai2 haak3 hei3 laa1"
+  },
+  {
+    "id": 500,
+    "cantonese": "保重",
+    "english": "Take care",
+    "tags": [
+      "polite",
+      "health"
+    ],
+    "jyutping": "bou2 zung6"
+  }
+]

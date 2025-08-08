@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CantoCards — Cantonese Learning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="logo">🀄</span>
+      <h1>CantoCards</h1>
+    </div>
+    <nav class="nav">
+      <button class="tab-btn active" data-target="#flashcards">Flashcards</button>
+      <button class="tab-btn" data-target="#quiz">Quiz</button>
+      <button class="tab-btn" data-target="#settings">Settings</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Flashcards -->
+    <section id="flashcards" class="tab-panel active">
+      <div class="panel-header">
+        <h2>Flashcards</h2>
+        <div class="filters">
+          <select id="tagFilter">
+            <option value="all">All tags</option>
+          </select>
+          <label class="toggle">
+            <input type="checkbox" id="shuffleFlash" />
+            <span>Shuffle</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="showEnglishFirst" />
+            <span>Show English first</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="flashcard">
+        <div class="flash-content">
+          <div id="flash-cantonese" class="flash-cantonese">—</div>
+          <div id="flash-jyutping" class="flash-jyutping">—</div>
+          <div id="flash-english" class="flash-english">—</div>
+        </div>
+        <div class="flash-dictionary">
+          <a id="flash-dict-link" href="#" target="_blank" class="dict-link">🔍 Look this up</a>
+        </div>
+        <div class="flash-actions">
+          <button id="btnSpeak" class="btn">🔊 Speak</button>
+          <button id="btnFlip" class="btn">🔁 Flip</button>
+          <button id="btnPrev" class="btn">⟨ Prev</button>
+          <button id="btnNext" class="btn">Next ⟩</button>
+          <button id="btnKnown" class="btn btn-secondary">⭐ Mark Known</button>
+        </div>
+        <div class="flash-meta">
+          <span id="flashIndex">0 / 0</span>
+          <span id="flashTag">tag: —</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz" class="tab-panel">
+      <div class="panel-header">
+        <h2>Quiz</h2>
+        <div class="filters">
+          <select id="quizMode">
+            <option value="en2zh">English → Cantonese</option>
+            <option value="zh2en">Cantonese → English</option>
+          </select>
+          <select id="quizTagFilter">
+            <option value="all">All tags</option>
+          </select>
+          <button id="btnNewQuiz" class="btn">New Game</button>
+        </div>
+      </div>
+
+      <div class="quiz-card">
+        <div id="quizPrompt" class="quiz-prompt">Press “New Game”</div>
+        <div id="quizOptions" class="quiz-options"></div>
+        <div class="quiz-actions">
+          <button id="quizSpeak" class="btn">🔊 Speak</button>
+          <button id="quizShowAnswer" class="btn">👀 Show Answer</button>
+        </div>
+        <div class="quiz-meta">
+          <span id="quizScore">Score: 0/0</span>
+        </div>
+        <div id="quizFeedback" class="quiz-feedback">—</div>
+      </div>
+    </section>
+
+
+
+    <!-- Settings -->
+    <section id="settings" class="tab-panel">
+      <div class="panel-header">
+        <h2>Settings</h2>
+      </div>
+      <div class="settings">
+        <div class="form-row">
+          <label for="voiceSelect">Voice</label>
+          <select id="voiceSelect"></select>
+        </div>
+        <div class="form-row">
+          <label for="rateRange">Rate</label>
+          <input id="rateRange" type="range" min="0.6" max="1.4" value="1.0" step="0.05" />
+          <span id="rateVal">1.0</span>
+        </div>
+        <div class="form-row">
+          <label for="pitchRange">Pitch</label>
+          <input id="pitchRange" type="range" min="0.7" max="1.3" value="1.0" step="0.05" />
+          <span id="pitchVal">1.0</span>
+        </div>
+        <div class="note">
+          Tip: Choose a Cantonese voice (zh-HK / Cantonese) if available in your system for best pronunciation. If not available, the browser will use the closest voice it has.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div>Made for learners of Cantonese (廣東話). Data stored locally in your browser.</div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
